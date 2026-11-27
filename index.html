@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4Ever Young Medical Aesthetics | Nurse-led med spa in Central El Paso</title>
+<meta name="description" content="Natural-looking injectables, laser hair removal, skin treatments and a supervised weight loss program by RN Patty Cazares. 1601 Wyoming Ave, El Paso. Hablamos español.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --plum:#3B1F24; --plum-2:#55303A; --rose:#C42F76; --rose-soft:#F3D3E1;
+  --gold:#9C6A16; --blush:#F8EEEE; --paper:#FFFBFA; --ink:#2A1A1D; --muted:#6E5A5E; --line:#E7D5D8;
+  --serif:"Bodoni Moda",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--blush);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* concept ribbon */
+.concept{background:var(--plum);color:#F6E6EA;font-size:13px;text-align:center;padding:8px 16px}
+.concept b{color:#fff;font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(248,238,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:52px;width:auto}
+.brand span{font:500 23px/1 var(--serif);letter-spacing:.01em;color:var(--plum)}
+.brand small{display:block;font:500 12px/1.3 var(--sans);letter-spacing:.02em;color:var(--gold);margin-top:5px}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--plum)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px;background:var(--paper)}
+.lang button{border:0;background:none;font:600 13px var(--sans);padding:6px 11px;border-radius:99px;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--plum);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;font:600 15px var(--sans);padding:14px 24px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn-rose{background:var(--rose);color:#fff}.btn-rose:hover{background:#A82563}
+.btn-line{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}.btn-line:hover{background:var(--plum);color:#fff}
+.nav .btn{padding:11px 18px;font-size:14px}
+@media (max-width:960px){.links{display:none}.nav{gap:14px}.nav .btn{margin-left:auto}}
+@media (max-width:520px){.brand span{font-size:19px}.brand small{display:none}.nav .btn{display:none}.lang{margin-left:auto}}
+
+/* hero */
+.hero{padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font:400 clamp(52px,7.6vw,104px)/.95 var(--serif);letter-spacing:-.02em;color:var(--plum);margin:0 0 26px}
+.hero h1 em{display:block;font-style:italic;color:var(--rose)}
+.hero p.lead{font-size:20px;line-height:1.55;max-width:31ch;color:var(--ink);margin:0 0 32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.proof strong{display:block;font:500 26px/1.1 var(--serif);color:var(--plum)}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 18px 18px}
+.arch .tag{position:absolute;left:-28px;bottom:42px;background:var(--paper);border-radius:16px;padding:16px 20px;box-shadow:0 18px 40px -18px rgba(59,31,36,.45);max-width:240px;font-size:14px;line-height:1.45}
+.arch .tag b{display:block;font:500 18px var(--serif);color:var(--plum)}
+@media (max-width:860px){.hero{padding:36px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:36px}.arch{max-width:420px}.arch .tag{left:12px}}
+
+/* sections */
+section{padding:88px 0}
+.h2{font:400 clamp(36px,4.6vw,58px)/1.05 var(--serif);letter-spacing:-.015em;color:var(--plum);margin:0 0 16px}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 44px;font-size:18px}
+
+/* offer */
+.offer{background:var(--plum);color:#F7E9EC;padding:0}
+.offer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px;padding-top:26px;padding-bottom:26px}
+.offer p{margin:0;font-size:17px;flex:1 1 420px}
+.offer p b{font:500 22px var(--serif);color:#fff;margin-right:8px}
+.offer .btn{background:#fff;color:var(--plum)}
+
+/* treatments */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tabs button{border:1px solid var(--line);background:var(--paper);color:var(--muted);font:500 15px var(--sans);padding:10px 18px;border-radius:99px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.menu{background:var(--paper);border-radius:22px;padding:8px 32px;box-shadow:0 1px 0 var(--line)}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row h3{margin:0 0 4px;font:500 22px/1.2 var(--serif);color:var(--plum)}
+.row p{margin:0;color:var(--muted);font-size:15px;max-width:60ch}
+.price{font-size:14px;color:var(--gold);font-weight:600;white-space:nowrap}
+.row button{border:0;background:none;color:var(--rose);font:600 15px var(--sans);cursor:pointer;padding:8px 0;white-space:nowrap}
+.row button:hover{text-decoration:underline}
+@media (max-width:640px){.menu{padding:4px 20px}.row{grid-template-columns:1fr auto}.row .price{grid-column:1}}
+
+/* booking */
+.book{background:var(--paper)}
+.book .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.book aside p{color:var(--muted)}
+.book aside ul{padding:0;margin:28px 0 0;list-style:none;display:grid;gap:14px;font-size:15px}
+.book aside li{padding-left:22px;position:relative}
+.book aside li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--rose)}
+.panel{background:var(--blush);border-radius:24px;padding:34px;min-height:430px}
+.steps{display:flex;gap:8px;margin-bottom:26px}
+.steps i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.steps i.on{background:var(--rose)}
+.panel h3{font:500 26px var(--serif);color:var(--plum);margin:0 0 18px}
+.grid-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pick{border:1.5px solid var(--line);background:var(--paper);border-radius:14px;padding:14px;text-align:left;font:500 15px/1.3 var(--sans);color:var(--ink);cursor:pointer}
+.pick small{display:block;color:var(--muted);font-weight:400;margin-top:3px}
+.pick:hover{border-color:var(--plum)}
+.pick[aria-pressed=true]{border-color:var(--rose);background:#fff;box-shadow:inset 0 0 0 1px var(--rose)}
+.pick:disabled{opacity:.4;cursor:not-allowed}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:18px}
+.field{display:grid;gap:6px;margin-bottom:14px;font-size:14px;font-weight:600;color:var(--plum)}
+.field input{font:16px var(--sans);padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+.panel .foot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;gap:12px}
+.back{background:none;border:0;color:var(--muted);font:500 15px var(--sans);cursor:pointer}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.done{text-align:left}
+.done .check{width:56px;height:56px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-size:28px;margin-bottom:18px}
+@media (max-width:860px){.book .wrap{grid-template-columns:1fr;gap:32px}.panel{padding:24px}}
+
+/* results + team */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card-img{border-radius:22px;overflow:hidden;background:var(--paper)}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-img div{padding:22px 26px}
+.card-img h3{font:500 24px var(--serif);color:var(--plum);margin:0 0 6px}
+.card-img p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.patty{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;background:var(--plum);color:#F4E4E8;border-radius:28px;padding:52px;margin-top:28px}
+.mono{width:150px;height:190px;border-radius:999px 999px 16px 16px;background:var(--plum-2);display:grid;place-items:center}
+.mono img{width:92px;filter:brightness(0) invert(1);opacity:.9}
+.patty blockquote{margin:0;font:400 clamp(24px,2.6vw,32px)/1.3 var(--serif);color:#fff}
+.patty cite{display:block;margin-top:18px;font:500 15px var(--sans);font-style:normal;color:#E8C9D3}
+@media (max-width:760px){.patty{grid-template-columns:1fr;padding:32px}}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;margin:0;font-size:16px}
+.visit dt{color:var(--muted)}
+.visit dd{margin:0;color:var(--ink);font-weight:500}
+.map{border-radius:22px;overflow:hidden;min-height:320px;background:var(--line)}
+.map iframe{border:0;width:100%;height:100%;min-height:320px}
+@media (max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+footer{background:var(--plum);color:#D9C1C8;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+/* assistant */
+.bot-btn{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--plum);color:#fff;border:0;border-radius:99px;padding:12px 18px 12px 12px;font:600 14px var(--sans);cursor:pointer;box-shadow:0 14px 30px -12px rgba(59,31,36,.6)}
+.bot-btn img{width:30px;height:30px;border-radius:50%;background:#fff;padding:3px}
+.bot{position:fixed;right:20px;bottom:84px;z-index:30;width:min(370px,calc(100vw - 40px));background:#fff;border-radius:22px;box-shadow:0 30px 60px -20px rgba(59,31,36,.5);overflow:hidden;display:none;flex-direction:column;max-height:min(560px,calc(100vh - 120px))}
+.bot.open{display:flex}
+.bot header{position:static;background:var(--plum);color:#fff;padding:16px 18px;border:0;display:flex;align-items:center;gap:10px;backdrop-filter:none}
+.bot header b{font:500 18px var(--serif)}
+.bot header small{display:block;color:#E8C9D3;font-size:12px}
+.bot header button{margin-left:auto;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.msgs{padding:16px;overflow:auto;display:flex;flex-direction:column;gap:10px;flex:1}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45}
+.m.b{background:var(--blush);border-bottom-left-radius:4px}
+.m.u{background:var(--rose);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 16px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 12px;font:500 13px var(--sans);color:var(--plum);cursor:pointer}
+.chips button:hover{border-color:var(--plum)}
+</style>
+</head>
+<body>
+
+<div class="concept" data-en="<b>Concept preview</b> prepared for 4Ever Young by Bunker Creativo. Not the live site." data-es="<b>Vista previa de concepto</b> preparada para 4Ever Young por Bunker Creativo. No es el sitio oficial."></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="4Ever Young home">
+      <img src="img/emblem.png" alt="" width="46" height="52">
+      <span>4Ever Young<small data-en="Med spa, Central El Paso" data-es="Med spa, centro de El Paso"></small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#treatments" data-en="Treatments" data-es="Tratamientos"></a>
+      <a href="#results" data-en="Results" data-es="Resultados"></a>
+      <a href="#visit" data-en="Visit" data-es="Visítanos"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn btn-rose" href="#book" data-en="Book free consult" data-es="Consulta gratis"></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span data-en="Love yourself" data-es="Quiérete"></span><em data-en="more." data-es="más."></em></h1>
+      <p class="lead" data-en="Natural results from a nurse who knows your name. Injectables, laser and skin care by RN Patty Cazares, in Central El Paso since 2019." data-es="Resultados naturales con una enfermera que te conoce por tu nombre. Inyectables, láser y cuidado de la piel con RN Patty Cazares, en el centro de El Paso desde 2019."></p>
+      <div class="cta-row">
+        <a class="btn btn-rose" href="#book" data-en="Book your free consultation" data-es="Agenda tu consulta gratis"></a>
+        <a class="btn btn-line" href="tel:9156918009" data-en="Call (915) 691-8009" data-es="Llama al (915) 691-8009"></a>
+      </div>
+      <div class="proof">
+        <div><strong>5.0</strong><span data-en="Google rating" data-es="en Google"></span></div>
+        <div><strong>233</strong><span data-en="patient reviews" data-es="reseñas"></span></div>
+        <div><strong>RN</strong><span data-en="licensed injector" data-es="enfermera certificada"></span></div>
+        <div><strong>ES</strong><span data-en="Hablamos español" data-es="Hablamos español"></span></div>
+      </div>
+    </div>
+    <div class="arch">
+      <img src="img/hero.webp" alt="" width="1100" height="1177" fetchpriority="high">
+      <div class="tag"><b data-en="Refreshed, never overdone" data-es="Fresca, nunca exagerada"></b><span data-en="Every plan starts with a free one-on-one consult." data-es="Cada plan empieza con una consulta personal gratis."></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="offer">
+  <div class="wrap">
+    <p><b data-en="New here?" data-es="¿Primera visita?"></b><span data-en="Free consultation, 10% off your first full month of the weight loss program, and a B12 shot on us." data-es="Consulta gratis, 10% de descuento en tu primer mes completo del programa de pérdida de peso y una inyección de B12 de regalo."></span></p>
+    <a class="btn" href="#book" data-en="Claim the offer" data-es="Quiero la promoción"></a>
+  </div>
+</div>
+
+<section id="treatments">
+  <div class="wrap">
+    <h2 class="h2" data-en="Treatments" data-es="Tratamientos"></h2>
+    <p class="sub" data-en="Not sure what you need? Book the free consult and Patty will build the plan with you." data-es="¿No sabes qué necesitas? Agenda la consulta gratis y Patty arma el plan contigo."></p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="menu" id="menu" role="tabpanel"></div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <aside>
+      <h2 class="h2" data-en="Book in under a minute" data-es="Agenda en menos de un minuto"></h2>
+      <p data-en="Pick a treatment, a day and a time. You get a text confirmation and a reminder the day before." data-es="Elige tratamiento, día y hora. Te llega confirmación por mensaje y un recordatorio un día antes."></p>
+      <ul>
+        <li data-en="Open around the clock, even when the clinic is closed" data-es="Abierto día y noche, aunque la clínica esté cerrada"></li>
+        <li data-en="$25 deposit holds your spot and goes toward your treatment" data-es="Un depósito de $25 aparta tu lugar y se abona a tu tratamiento"></li>
+        <li data-en="Reschedule from your text up to 24 hours before" data-es="Cambia tu cita desde el mensaje hasta 24 horas antes"></li>
+      </ul>
+    </aside>
+    <div class="panel" id="panel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <h2 class="h2" data-en="Results that still look like you" data-es="Resultados que se ven como tú"></h2>
+    <p class="sub" data-en="Subtle lips, smoother lines, smooth skin all year. Ask to see real before-and-afters at your consult." data-es="Labios sutiles, líneas suavizadas, piel suave todo el año. Pide ver antes y después reales en tu consulta."></p>
+    <div class="duo">
+      <div class="card-img"><img src="img/lips.webp" alt="" loading="lazy" width="900" height="564"><div><h3 data-en="Lip enhancement" data-es="Aumento de labios"></h3><p data-en="Half or full syringe, mapped to your natural shape." data-es="Media o una jeringa, diseñada según tu forma natural."></p></div></div>
+      <div class="card-img"><img src="img/consult.webp" alt="" loading="lazy" width="1400" height="894"><div><h3 data-en="A plan before any needle" data-es="Un plan antes de cualquier tratamiento"></h3><p data-en="Your consult covers goals, budget and what to expect." data-es="En tu consulta vemos metas, presupuesto y qué esperar."></p></div></div>
+    </div>
+    <div class="patty">
+      <div class="mono"><img src="img/emblem.png" alt=""></div>
+      <div>
+        <blockquote data-en="“Real natural results, honest care, and transparent pricing.”" data-es="“Resultados naturales, trato honesto y precios claros.”"></blockquote>
+        <cite data-en="RN Patty Cazares, BSN, founder and nurse injector" data-es="RN Patty Cazares, BSN, fundadora y enfermera inyectora"></cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2 class="h2" data-en="Visit the clinic" data-es="Visita la clínica"></h2>
+      <p class="sub" data-en="On Wyoming Ave in Central El Paso, close to downtown." data-es="Sobre la Wyoming Ave, en el centro de El Paso."></p>
+      <dl>
+        <dt data-en="Address" data-es="Dirección"></dt><dd>1601 Wyoming Ave, El Paso, TX 79902</dd>
+        <dt data-en="Phone" data-es="Teléfono"></dt><dd><a href="tel:9156918009">(915) 691-8009</a></dd>
+        <dt data-en="Mon–Thu" data-es="Lun–Jue"></dt><dd>9:00 am – 6:00 pm</dd>
+        <dt data-en="Fri–Sat" data-es="Vie–Sáb"></dt><dd>9:00 am – 1:00 pm</dd>
+        <dt data-en="Sunday" data-es="Domingo"></dt><dd data-en="Closed. Online booking stays open." data-es="Cerrado. La reserva en línea sigue abierta."></dd>
+      </dl>
+      <div class="cta-row" style="margin-top:32px"><a class="btn btn-rose" href="#book" data-en="Book your free consultation" data-es="Agenda tu consulta gratis"></a></div>
+    </div>
+    <div class="map"><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=1601+Wyoming+Ave,+El+Paso,+TX+79902&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 4Ever Young Medical Aesthetics</span><span data-en="Results vary. Treatments performed by a licensed Registered Nurse." data-es="Los resultados varían. Tratamientos realizados por enfermera registrada con licencia."></span></div></footer>
+
+<button class="bot-btn" id="botBtn" aria-expanded="false" aria-controls="bot"><img src="img/emblem.png" alt=""><span data-en="Questions? Ask 24/7" data-es="¿Dudas? Pregunta 24/7"></span></button>
+<div class="bot" id="bot" role="dialog" aria-label="4Ever Young assistant">
+  <header><div><b>4Ever Young</b><small data-en="Assistant, replies instantly in EN/ES" data-es="Asistente, responde al instante en EN/ES"></small></div><button id="botX" aria-label="Close">×</button></header>
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+</div>
+
+<script>
+const T={en:{},es:{}};
+let lang='en';
+const L=(en,es)=>lang==='es'?es:en;
+
+/* treatments */
+const CATS=[
+ {id:'face',en:'Face',es:'Rostro',items:[
+  ['Wrinkle relaxers','Relajantes de arrugas','Softens forehead lines, crow’s feet and frown lines with Dysport or botulinum toxin.','Suaviza líneas de la frente, patas de gallo y entrecejo con Dysport o toxina botulínica.','Custom','A la medida'],
+  ['Lip filler','Relleno de labios','Half or full syringe of Restylane or Juvéderm for hydration and natural definition.','Media o una jeringa de Restylane o Juvéderm para hidratar y definir natural.','½ or 1 syringe','½ o 1 jeringa'],
+  ['Dermal fillers','Rellenos dérmicos','Restores cheek volume, defines the jawline and softens deep folds.','Devuelve volumen a pómulos, define la mandíbula y suaviza pliegues.','Custom','A la medida'],
+  ['Double chin reduction','Reducción de papada','Non-surgical injections that sculpt a cleaner jawline profile.','Inyecciones sin cirugía que esculpen el perfil de la mandíbula.','Per session','Por sesión'],
+  ['Plasma facial','Facial de plasma','Your own platelet-rich plasma with microneedling for glow and texture.','Tu propio plasma rico en plaquetas con microagujas para brillo y textura.','Per session','Por sesión']]},
+ {id:'laser',en:'Laser hair removal',es:'Depilación láser',items:[
+  ['Small area','Área chica','Upper lip, chin, sideburns or underarms.','Bigote, barbilla, patillas o axilas.','3 sessions','3 sesiones'],
+  ['Medium area','Área mediana','Bikini line, half arms or lower legs.','Bikini, medio brazo o media pierna.','3 sessions','3 sesiones'],
+  ['Large area','Área grande','Full legs, full back or chest.','Piernas completas, espalda o pecho.','3 sessions','3 sesiones']]},
+ {id:'skin',en:'Skin spots',es:'Manchas y piel',items:[
+  ['Skin tags and cherry angiomas','Verrugas y angiomas','Quick removal, small or large.','Retiro rápido, chicos o grandes.','By size','Por tamaño'],
+  ['Flat hyperpigmentation','Manchas planas','Spot care sized dime, nickel or quarter.','Tratamiento por tamaño de moneda.','By size','Por tamaño'],
+  ['Broken capillaries and spider veins','Capilares y arañitas','Vascular care for visible redness.','Tratamiento para enrojecimiento visible.','Per area','Por área']]},
+ {id:'body',en:'Body & wellness',es:'Cuerpo y bienestar',items:[
+  ['Medical weight loss','Pérdida de peso médica','Supervised program with weekly check-ins with Yesenia.','Programa supervisado con revisión semanal con Yesenia.','1st month $80/week','1er mes $80/semana'],
+  ['Localized fat dissolver','Reductor de grasa localizada','Targets stubborn pockets to contour problem areas.','Ataca zonas difíciles para moldear.','Per session','Por sesión'],
+  ['IV vitamin infusions','Sueros de vitaminas','Hydration and vitamins for energy and immunity.','Hidratación y vitaminas para energía y defensas.','From $100','Desde $100'],
+  ['Hyperbaric oxygen chamber','Cámara hiperbárica','More oxygen to support recovery and reduce inflammation.','Más oxígeno para recuperación y menos inflamación.','From $75','Desde $75'],
+  ['Vitamin B12 shot','Inyección de B12','A quick boost for energy and metabolism.','Un impulso rápido de energía y metabolismo.','Quick visit','Visita rápida']]}
+];
+let cat='face';
+function renderMenu(){
+  const tabs=document.getElementById('tabs');
+  tabs.innerHTML=CATS.map(c=>`<button role="tab" aria-selected="${c.id===cat}" data-cat="${c.id}">${L(c.en,c.es)}</button>`).join('');
+  const c=CATS.find(c=>c.id===cat);
+  document.getElementById('menu').innerHTML=c.items.map(i=>`<div class="row"><div><h3>${L(i[0],i[1])}</h3><p>${L(i[2],i[3])}</p></div><span class="price">${L(i[4],i[5])}</span><button data-book="${L(i[0],i[1])}">${L('Book','Agendar')}</button></div>`).join('');
+}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.cat;renderMenu()});
+document.getElementById('menu').addEventListener('click',e=>{const b=e.target.closest('[data-book]');if(!b)return;S={step:1,svc:b.dataset.book};renderBook();document.getElementById('book').scrollIntoView()});
+
+/* booking */
+let S={step:0};
+const SVC=[['Free consultation','Consulta gratis','15 min'],['Wrinkle relaxers','Relajantes de arrugas','30 min'],['Lip filler','Relleno de labios','45 min'],['Laser hair removal','Depilación láser','30 min'],['Medical weight loss','Pérdida de peso médica','20 min'],['Plasma facial','Facial de plasma','60 min']];
+function days(){const out=[];const d=new Date();d.setHours(0,0,0,0);for(let i=1;out.length<6;i++){const x=new Date(d);x.setDate(d.getDate()+i);out.push(x)}return out}
+function slots(dt){const w=dt.getDay();if(w===0)return[];const end=(w===5||w===6)?13:18;const r=[];for(let h=9;h<end;h++){r.push(h+':00');if(h<end-1||end===18)r.push(h+':30')}return r.filter((_,i)=>((dt.getDate()+i)%3)!==0)}
+const fmt=(t)=>{let [h,m]=t.split(':');h=+h;return (h>12?h-12:h)+':'+m+(h>=12?' pm':' am')};
+function bar(){return `<div class="steps">${[0,1,2,3].map(i=>`<i class="${i<=S.step?'on':''}"></i>`).join('')}</div>`}
+function renderBook(){
+  const p=document.getElementById('panel');let h=bar();
+  if(S.step===0){
+    h+=`<h3>${L('What would you like to book?','¿Qué quieres agendar?')}</h3><div class="grid-pick">`+SVC.map(s=>`<button class="pick" data-svc="${L(s[0],s[1])}">${L(s[0],s[1])}<small>${s[2]}</small></button>`).join('')+`</div><p class="note">${L('Not sure? Start with the free consultation.','¿No sabes? Empieza con la consulta gratis.')}</p>`;
+  }else if(S.step===1){
+    const loc=lang==='es'?'es-MX':'en-US';
+    h+=`<h3>${S.svc}: ${L('pick a day','elige el día')}</h3><div class="grid-pick">`+days().map(d=>{const closed=d.getDay()===0;return `<button class="pick" data-day="${d.toISOString()}" ${closed?'disabled':''} aria-pressed="${S.day===d.toISOString()}">${d.toLocaleDateString(loc,{weekday:'long'})}<small>${closed?L('Closed','Cerrado'):d.toLocaleDateString(loc,{month:'short',day:'numeric'})}</small></button>`}).join('')+`</div>`;
+    if(S.day){h+=`<div class="times">`+slots(new Date(S.day)).map(t=>`<button class="pick" data-time="${t}">${fmt(t)}</button>`).join('')+`</div>`}
+    h+=`<div class="foot"><button class="back" data-go="0">← ${L('Back','Atrás')}</button></div>`;
+  }else if(S.step===2){
+    const d=new Date(S.day).toLocaleDateString(lang==='es'?'es-MX':'en-US',{weekday:'long',month:'long',day:'numeric'});
+    h+=`<h3>${L('Almost done','Ya casi')}</h3><p style="margin:0 0 18px;color:var(--muted)">${S.svc}, ${d}, ${fmt(S.time)}</p>
+    <form id="f"><label class="field">${L('Name','Nombre')}<input required name="n" autocomplete="name"></label>
+    <label class="field">${L('Mobile number','Celular')}<input required name="p" type="tel" autocomplete="tel" placeholder="(915) 555-0123"></label>
+    <div class="foot"><button type="button" class="back" data-go="1">← ${L('Back','Atrás')}</button><button class="btn btn-rose">${L('Hold my spot','Apartar mi cita')}</button></div>
+    <p class="note">${L('Demo only: no real booking or charge is made.','Solo demostración: no se crea cita ni se cobra nada.')}</p></form>`;
+  }else{
+    h+=`<div class="done"><div class="check">✓</div><h3>${L('You’re booked, ','Listo, ')}${S.name}</h3><p>${L('We just texted your confirmation and the $25 deposit link. You’ll get a reminder the day before.','Te mandamos por mensaje la confirmación y el enlace del depósito de $25. Te llega un recordatorio un día antes.')}</p><button class="btn btn-line" data-go="0">${L('Book another','Agendar otra')}</button></div>`;
+  }
+  p.innerHTML=h;
+  const f=document.getElementById('f');if(f)f.addEventListener('submit',e=>{e.preventDefault();S.name=f.n.value.split(' ')[0];S.step=3;renderBook()});
+}
+document.getElementById('panel').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.svc){S={step:1,svc:b.dataset.svc}}
+  else if(b.dataset.day){S.day=b.dataset.day}
+  else if(b.dataset.time){S.time=b.dataset.time;S.step=2}
+  else if(b.dataset.go){S.step=+b.dataset.go;if(S.step===0)S={step:0}}
+  else return;
+  renderBook();
+});
+
+/* assistant */
+const QA=[
+ [['Do you speak Spanish?','¿Hablan español?'],['Yes! Patty and the team speak Spanish. You can also call (915) 900-6077.','¡Sí! Patty y el equipo hablan español. También puedes llamar al (915) 900-6077.']],
+ [['How does the deposit work?','¿Cómo funciona el depósito?'],['A $25 deposit holds your spot and counts toward your treatment. Reschedule free with 24+ hours notice.','Un depósito de $25 aparta tu cita y se abona al tratamiento. Puedes cambiarla gratis con 24+ horas de aviso.']],
+ [['Are you open today?','¿Abren hoy?'],['Mon–Thu 9am–6pm, Fri–Sat 9am–1pm. Online booking is open 24/7.','Lun–Jue 9am–6pm, Vie–Sáb 9am–1pm. La reserva en línea está abierta 24/7.']],
+ [['Book a free consult','Agendar consulta gratis'],['Great. I opened the booking panel for you. It takes under a minute.','Perfecto. Te abrí el panel de citas. Toma menos de un minuto.'],true]
+];
+const msgs=document.getElementById('msgs'),chips=document.getElementById('chips'),bot=document.getElementById('bot'),botBtn=document.getElementById('botBtn');
+function add(t,who){const d=document.createElement('div');d.className='m '+who;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function resetBot(){msgs.innerHTML='';add(L('Hi! I’m the 4Ever Young assistant. I can answer questions or book you in, any time.','¡Hola! Soy el asistente de 4Ever Young. Resuelvo dudas o te agendo cita a cualquier hora.'),'b');chips.innerHTML=QA.map((q,i)=>`<button data-q="${i}">${L(q[0][0],q[0][1])}</button>`).join('')}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=QA[+b.dataset.q];add(L(q[0][0],q[0][1]),'u');setTimeout(()=>{add(L(q[1][0],q[1][1]),'b');if(q[2]){S={step:0};renderBook();setTimeout(()=>document.getElementById('book').scrollIntoView(),500)}},450)});
+botBtn.addEventListener('click',()=>{const o=bot.classList.toggle('open');botBtn.setAttribute('aria-expanded',o)});
+document.getElementById('botX').addEventListener('click',()=>{bot.classList.remove('open');botBtn.setAttribute('aria-expanded',false);botBtn.focus()});
+
+/* i18n */
+function setLang(l){
+  lang=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[l]});
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  renderMenu();renderBook();resetBot();
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+setLang(new URLSearchParams(location.search).get('lang')==='es'?'es':'en');
+</script>
+</body>
+</html>
