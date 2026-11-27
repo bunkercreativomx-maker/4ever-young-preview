@@ -20,7 +20,7 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--blush);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
@@ -97,7 +97,7 @@ section{padding:88px 0}
 .book aside ul{padding:0;margin:28px 0 0;list-style:none;display:grid;gap:14px;font-size:15px}
 .book aside li{padding-left:22px;position:relative}
 .book aside li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--rose)}
-.panel{background:var(--blush);border-radius:24px;padding:34px;min-height:430px}
+.panel{background:var(--blush);border-radius:24px;padding:34px;min-height:340px}
 .steps{display:flex;gap:8px;margin-bottom:26px}
 .steps i{flex:1;height:4px;border-radius:4px;background:var(--line)}
 .steps i.on{background:var(--rose)}
@@ -147,6 +147,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 /* assistant */
 .bot-btn{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--plum);color:#fff;border:0;border-radius:99px;padding:12px 18px 12px 12px;font:600 14px var(--sans);cursor:pointer;box-shadow:0 14px 30px -12px rgba(59,31,36,.6)}
 .bot-btn img{width:30px;height:30px;border-radius:50%;background:#fff;padding:3px}
+@media (max-width:520px){.bot-btn{padding:10px}.bot-btn span{display:none}.bot-btn img{width:34px;height:34px}}
 .bot{position:fixed;right:20px;bottom:84px;z-index:30;width:min(370px,calc(100vw - 40px));background:#fff;border-radius:22px;box-shadow:0 30px 60px -20px rgba(59,31,36,.5);overflow:hidden;display:none;flex-direction:column;max-height:min(560px,calc(100vh - 120px))}
 .bot.open{display:flex}
 .bot header{position:static;background:var(--plum);color:#fff;padding:16px 18px;border:0;display:flex;align-items:center;gap:10px;backdrop-filter:none}
@@ -272,7 +273,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
       </dl>
       <div class="cta-row" style="margin-top:32px"><a class="btn btn-rose" href="#book" data-en="Book your free consultation" data-es="Agenda tu consulta gratis"></a></div>
     </div>
-    <div class="map"><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=1601+Wyoming+Ave,+El+Paso,+TX+79902&output=embed"></iframe></div>
+    <div class="map"><iframe title="Map" src="https://www.google.com/maps?q=1601+Wyoming+Ave,+El+Paso,+TX+79902&output=embed"></iframe></div>
   </div>
 </section>
 </main>
